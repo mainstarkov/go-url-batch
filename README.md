@@ -1,5 +1,7 @@
 # URL Batch
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=go-url-batch)**
+
 Группирует список HTTP(S)-адресов по имени хоста и считает количество записей в каждой группе.
 
 [Открыть демо](https://mainstarkov.github.io/go-url-batch/)
